@@ -1,3 +1,8 @@
 # Welcome to the Hextraction-Wiki wiki!
-## This wiki is still cooking. Not only is the the game a WIP but this wiki is too.
-~~Testing editing from another account.~~
+**This wiki is still cooking. Not only is the the game a WIP but this wiki is too.**
+For the time being this wiki is going to be public in order to accelerate the process of filling out the wiki.
+This home page will be a landing page as well as a general bulletin board for the time being.
+**Broad goals:**
+* General Rules
+* Getting started / making the game
+* The core tiles as pages

@@ -1,1 +1,1 @@
-This is the Asterisk tile page.
+This is the page for listing basic tiles

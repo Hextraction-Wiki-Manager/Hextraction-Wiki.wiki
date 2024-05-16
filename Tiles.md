@@ -2,9 +2,9 @@
 
 A hub for all available tiles.
 
-## [Original Tiles](https://github.com/Hextraction-Wiki-Manager/Hextraction-Wiki/wiki/Original-Tiles)
+## [Original Tiles](https://github.com/Hextraction-Wiki-Manager/Hextraction-Wiki/wiki/Original Tiles)
 
-## [Premium Tiles ](https://github.com/Hextraction-Wiki-Manager/Hextraction-Wiki/wiki/Premium-Tiles)
+## [Premium Tiles ](https://github.com/Hextraction-Wiki-Manager/Hextraction-Wiki/wiki/Premium Tiles)
 
-## [Community Tiles](https://github.com/Hextraction-Wiki-Manager/Hextraction-Wiki/wiki/Community-Tiles)
+## [Community Tiles](https://github.com/Hextraction-Wiki-Manager/Hextraction-Wiki/wiki/Community Tiles)
 

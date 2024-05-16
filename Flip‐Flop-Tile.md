@@ -14,8 +14,8 @@ A mechanical tile that alternates exiting left and right.
 1. Stack on screw on the bottom of the flipper.
 1. Install the flipper, keep slightly loose.
 
-# Link
+# Download Link
 https://thangs.com/designer/ZackFreedman/3d-model/Hextraction%20Flip-Flop%20Tile-856502
 
-# Creator:
+# Creator
 [ZackFreedman](https://thangs.com/designer/ZackFreedman)

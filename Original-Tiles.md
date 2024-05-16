@@ -29,7 +29,7 @@ Please note that a tile could be categorized in multiple ways as it may possess 
 
 # On Play
 
-- [Tile With Nothing](https://github.com/Hextraction-Wiki-Manager/Hextraction-Wiki/wiki/tile-with-nothing-tile)
+- [Tile With Nothing](https://github.com/Hextraction-Wiki-Manager/Hextraction-Wiki/wiki/Tile-With-Nothing)
 
 # Trap
 - [Double Trap](https://github.com/Hextraction-Wiki-Manager/Hextraction-Wiki/wiki/double-trap-tile)

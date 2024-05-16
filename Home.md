@@ -6,4 +6,4 @@ This home page will be a landing page as well as a general bulletin board for th
 **Broad goals:**
 * General Rules
 * Getting started / making the game
-* The core tiles as pages
+* Finalizing Tile page formatting

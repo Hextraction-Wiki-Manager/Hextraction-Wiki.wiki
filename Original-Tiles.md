@@ -17,7 +17,7 @@ Please note that a tile could be categorized in multiple ways as it may possess 
 - [Tile Built for Two](https://github.com/Hextraction-Wiki-Manager/Hextraction-Wiki/wiki/Tile-Built-For-Two)
 
 ## Mechanical
-- [Flip-Flop](https://github.com/Hextraction-Wiki-Manager/Hextraction-Wiki/wiki/flipflop-tile)
+- [Flip-Flop](https://github.com/Hextraction-Wiki-Manager/Hextraction-Wiki/wiki/flip-flop-tile)
 - [King](https://github.com/Hextraction-Wiki-Manager/Hextraction-Wiki/wiki/king-tile)
 - [Launcher](https://github.com/Hextraction-Wiki-Manager/Hextraction-Wiki/wiki/launcher-tile)
 - [Sozu](https://github.com/Hextraction-Wiki-Manager/Hextraction-Wiki/wiki/sozu-tile)

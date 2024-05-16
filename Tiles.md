@@ -8,5 +8,5 @@ A hub for all available tiles.
 
 ## [Community Tiles](https://github.com/Hextraction-Wiki-Manager/Hextraction-Wiki/wiki/Community-Tiles)
 
-[Template Tile](https://github.com/Hextraction-Wiki-Manager/Hextraction-Wiki/wiki/Template-Tile)
+[Tile Page Template](https://github.com/Hextraction-Wiki-Manager/Hextraction-Wiki/wiki/Template-Tile)
 

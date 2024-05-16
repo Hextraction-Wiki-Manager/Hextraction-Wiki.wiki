@@ -21,7 +21,7 @@ Please note that a tile could be categorized in multiple ways as it may possess 
 
 ## Combo
 - [Tile Build for Two](https://github.com/Hextraction-Wiki-Manager/Hextraction-Wiki/wiki/tile-built-for-two-tile)
-- [teleport](https://github.com/Hextraction-Wiki-Manager/Hextraction-Wiki/wiki/teleport-tile)
+- [Teleport](https://github.com/Hextraction-Wiki-Manager/Hextraction-Wiki/wiki/teleport-tile)
 
 ## Mechanical
 - [Flip-Flop](https://github.com/Hextraction-Wiki-Manager/Hextraction-Wiki/wiki/flipflop-tile)
@@ -46,4 +46,3 @@ Please note that a tile could be categorized in multiple ways as it may possess 
 - [Holographic Tileframe](https://github.com/Hextraction-Wiki-Manager/Hextraction-Wiki/wiki/holographic-tileframe)
 - [Red Hot Steel Ball Tile (RHSBT)](https://github.com/Hextraction-Wiki-Manager/Hextraction-Wiki/wiki/rhsbt-tile)
 - [Teleport](https://github.com/Hextraction-Wiki-Manager/Hextraction-Wiki/wiki/teleport-tile)
-

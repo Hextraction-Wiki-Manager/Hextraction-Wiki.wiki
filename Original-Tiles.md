@@ -28,7 +28,7 @@ Please note that a tile could be categorized in multiple ways as it may possess 
 - [Title Card Logo Tiles](https://github.com/Hextraction-Wiki-Manager/Hextraction-Wiki/wiki/title-card-logo-tiles)
 
 # On Play
-- [Seek](https://github.com/Hextraction-Wiki-Manager/Hextraction-Wiki/wiki/seek-tile)
+
 - [Tile With Nothing](https://github.com/Hextraction-Wiki-Manager/Hextraction-Wiki/wiki/tile-with-nothing-tile)
 
 # Trap
@@ -43,5 +43,6 @@ Please note that a tile could be categorized in multiple ways as it may possess 
 - [Gear](https://github.com/Hextraction-Wiki-Manager/Hextraction-Wiki/wiki/gear-tile)
 - [Holographic Tileframe](https://github.com/Hextraction-Wiki-Manager/Hextraction-Wiki/wiki/holographic-tileframe)
 - [Red Hot Steel Ball Tile (RHSBT)](https://github.com/Hextraction-Wiki-Manager/Hextraction-Wiki/wiki/rhsbt-tile)
+- [Seek](https://github.com/Hextraction-Wiki-Manager/Hextraction-Wiki/wiki/seek-tile)
 - [Teleport](https://github.com/Hextraction-Wiki-Manager/Hextraction-Wiki/wiki/teleport-tile)
 - [Void](https://github.com/Hextraction-Wiki-Manager/Hextraction-Wiki/wiki/void-tile)

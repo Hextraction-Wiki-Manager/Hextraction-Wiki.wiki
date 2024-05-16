@@ -7,8 +7,8 @@ This template is laid out with filler text and examples. If a section is not rel
 **Effect Cause**: Effect Description
 
 # Hardware Required
-* Four 6x2 magnets
 * Two M3x12 screws
+* Four 6x2 magnets
 * Etc.
 
 # Printing Instructions
@@ -22,14 +22,17 @@ This template is laid out with filler text and examples. If a section is not rel
 3. Etc.
 
 # Download Link
-Make a link to the download page of the tile. If links to a set, specify the set's name. Here's an example:
+Make a link to the original download page of the tile. If this links to a set, specify the set's name. Don't used link shorteners like Bitly, but shortened links are fine. Here's an example:
+
 https://thangs.com/designer/ZackFreedman/3d-model/Hextraction%20Basic%20Tiles-856511
 
+https://than.gs/m/856511
+
 # Related
-Make bulleted links that references another tile's page on the GitHub. Here's an example:
+Make bulleted links that references another tile's page on the GitHub. These should be tiles with similar pathing or similar effects. Here's some examples:
 * [Asterisk](https://github.com/Hextraction-Wiki-Manager/Hextraction-Wiki/wiki/asterisk-tile)
 
 # Creator
-Make a link to the tile creator's store page. Here's an example:
+Make a link to the tile creator's store page. If the creator is on multiple sites, specify that. Here's an example:
 
-[ZackFreedman](https://thangs.com/designer/ZackFreedman)
+[ZackFreedman](https://thangs.com/designer/ZackFreedman) Thangs.com

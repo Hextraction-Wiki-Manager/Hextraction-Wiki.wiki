@@ -9,7 +9,6 @@ https://thangs.com/designer/ZackFreedman/3d-model/Hextraction%20Tile%20with%20No
 
 # Related
 [J Tile](https://github.com/Hextraction-Wiki-Manager/Hextraction-Wiki/wiki/j-tile)
-Effectless Version
 
 # Creator
 [ZackFreedman](https://thangs.com/designer/ZackFreedman)

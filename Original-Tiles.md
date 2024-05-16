@@ -42,7 +42,7 @@ Please note that a tile could be categorized in multiple ways as it may possess 
 - [Clone](https://github.com/Hextraction-Wiki-Manager/Hextraction-Wiki/wiki/clone-tile)
 - [Gear](https://github.com/Hextraction-Wiki-Manager/Hextraction-Wiki/wiki/gear-tile)
 - [Holographic Tileframe](https://github.com/Hextraction-Wiki-Manager/Hextraction-Wiki/wiki/holographic-tileframe)
-- [Red Hot Steel Ball Tile (RHSBT)](https://github.com/Hextraction-Wiki-Manager/Hextraction-Wiki/wiki/rhsbt-tile)
+- [Red Hot Steel Ball Tile (RHSBT)](https://github.com/Hextraction-Wiki-Manager/Hextraction-Wiki/wiki/Red-Hot-Steel-Ball-Tile-(RHSBT))
 - [Seek](https://github.com/Hextraction-Wiki-Manager/Hextraction-Wiki/wiki/seek-tile)
 - [Teleport](https://github.com/Hextraction-Wiki-Manager/Hextraction-Wiki/wiki/teleport-tile)
 - [Void](https://github.com/Hextraction-Wiki-Manager/Hextraction-Wiki/wiki/void-tile)

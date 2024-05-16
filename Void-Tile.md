@@ -1,4 +1,4 @@
-#Description
+# Description
 A high variance tile that redirects balls, ramps balls into the air, or destroys the tile if a ball falls through the hole.
 
 # Rules

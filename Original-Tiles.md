@@ -12,11 +12,11 @@ Please note that a tile could be categorized in multiple ways as it may possess 
 - [S](https://github.com/Hextraction-Wiki-Manager/Hextraction-Wiki/wiki/s-tile)
 - [Z](https://github.com/Hextraction-Wiki-Manager/Hextraction-Wiki/wiki/z-tile)
 
-## Combo
+# Combo
 - [Teleport](https://github.com/Hextraction-Wiki-Manager/Hextraction-Wiki/wiki/teleport-tile)
 - [Tile Built for Two](https://github.com/Hextraction-Wiki-Manager/Hextraction-Wiki/wiki/Tile-Built-For-Two)
 
-## Mechanical
+# Mechanical
 - [Flip-Flop](https://github.com/Hextraction-Wiki-Manager/Hextraction-Wiki/wiki/Flip%E2%80%90Flop-Tile)
 - [King](https://github.com/Hextraction-Wiki-Manager/Hextraction-Wiki/wiki/king-tile)
 - [Launcher](https://github.com/Hextraction-Wiki-Manager/Hextraction-Wiki/wiki/launcher-tile)

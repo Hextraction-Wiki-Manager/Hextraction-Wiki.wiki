@@ -2,6 +2,9 @@ A categorized alphabetical list of all original tiles.
 
 Please note that a tile could be categorized in multiple ways as it may possess multiple features!
 
+# Template
+- [Template](https://github.com/Hextraction-Wiki-Manager/Hextraction-Wiki/wiki/template-tile)
+
 # Basic
 - [Asterisk](https://github.com/Hextraction-Wiki-Manager/Hextraction-Wiki/wiki/asterisk-tile)
 - [DC](https://github.com/Hextraction-Wiki-Manager/Hextraction-Wiki/wiki/dc-tile)

@@ -10,7 +10,7 @@ Jam 4 snippets of filament in the peg holes.
 ## Screw Pegs
 If peg holes are tight, drill out with a 2mm bit. Then install four M4x12 screws from the bottom or top.
 
-# Link
+# Download Link
 https://thangs.com/designer/ZackFreedman/3d-model/Hextraction%20Pachinko%20Tile-837138
 
 # Creator

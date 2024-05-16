@@ -1,10 +1,10 @@
 # Tiles
 
-A list of all available tiles.
+A hub for all available tiles.
 
-## Original
+## [Original Tiles](https://github.com/Hextraction-Wiki-Manager/Hextraction-Wiki/wiki/original-tiles)
 
-## Premium
+## [Premium Tiles ](https://github.com/Hextraction-Wiki-Manager/Hextraction-Wiki/wiki/premium-tiles)
 
-## Community
+## [Community Tiles](https://github.com/Hextraction-Wiki-Manager/Hextraction-Wiki/wiki/Community-tiles)
 

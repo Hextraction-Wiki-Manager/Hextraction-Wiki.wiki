@@ -1,7 +1,7 @@
 A high variance tile that redirects balls, ramps balls into the air, destroys the tile if a ball falls through the hole.
 
 ## Rules:
-**Limit:** Can't Be played after rolling for your turn
+**Limit:** Can't Be played after rolling for your turn.
 
 **Trigger:** If a ball falls through, it counts as falling off the side.
 

@@ -14,7 +14,7 @@ Please note that a tile could be categorized in multiple ways as it may possess 
 - [Z](https://github.com/Hextraction-Wiki-Manager/Hextraction-Wiki/wiki/z-tile)
 
 ## Non-Standard Pathing
-- [Beta Forbidden](https://github.com/Hextraction-Wiki-Manager/Hextraction-Wiki/wiki/beta-forbidden-tile)
+- [Beta Forbidden (Voidstar Lab Tile)](https://github.com/Hextraction-Wiki-Manager/Hextraction-Wiki/wiki/beta-forbidden-tile)
 - [Pachinko](https://github.com/Hextraction-Wiki-Manager/Hextraction-Wiki/wiki/pachinko-tile)
 - [Title Card Logo Tiles](https://github.com/Hextraction-Wiki-Manager/Hextraction-Wiki/wiki/title-card-logo-tiles)
 - [Void](https://github.com/Hextraction-Wiki-Manager/Hextraction-Wiki/wiki/void-tile)

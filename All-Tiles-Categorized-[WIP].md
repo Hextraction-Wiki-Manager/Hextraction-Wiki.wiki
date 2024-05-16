@@ -1,4 +1,8 @@
-~~~Boards/ Gutters~~~
+Note: All This information should be moved to their respected pages
+
+
+
+# Boards/ Gutters
 Original Game Board https://thangs.com/designer/ZackFreedman/3d-model/Hextraction%20Game%20Boards-856439
 
 Super Fancy Board https://thangs.com/designer/Inaudable/3d-model/Super%20Fancy%20Remix%20of%20the%20Hextraction%20Game%20Board-955813
@@ -18,7 +22,7 @@ Side Gutter Fancy Mod https://thangs.com/designer/andrewtho5942/3d-model/Full%20
 5-8 Plate https://thangs.com/designer/tommi.paakko/3d-model/Hextraction%205-8%20Plate-858676
 
 
-~~~Accessories~~~
+# Accessories
 Tile Hopper https://thangs.com/designer/Scoot3r/3d-model/Hextraction%20Tile%20Hopper-914580
 
 Sloping Underboard Tray https://thangs.com/designer/hpalinux/3d-model/Hextraction%3A%20Sloping%20underboard%20tray-911804
@@ -38,7 +42,7 @@ Ball-Catcher & Mount https://thangs.com/designer/iceblade10/3d-model/Hextraction
 Tile/Ball Holder https://thangs.com/designer/WinnerBit/3d-model/Hextraction%20Tile%2FBall%20Holder%20%28Modular%20%2F%20tiny%20printer%20version%29-932580
 
 
-~~~Basic Tiles~~~
+# Basic Tiles
 
 3 Curves https://thangs.com/designer/BamBam%20Design/3d-model/914317
 
@@ -132,7 +136,7 @@ Zigzag https://thangs.com/designer/3Dthee/3d-model/Hextraction%20-%20zigzag%20ti
 
 
 
-~~~Mechanical Tiles~~~
+# Mechanical Tiles
 
 AltWave https://thangs.com/designer/NoStepOnDeez/3d-model/Hextraction%20AltWave%20Tile-1031259
 
@@ -176,8 +180,7 @@ Sozu https://thangs.com/designer/ZackFreedman/3d-model/Hextraction%20Sozu%20Tile
 
 Trampoline https://thangs.com/designer/timothyjackman/3d-model/Hextraction%20Trampoline%20Tile-907224
 
-Turnstile (Premium) https://thangs.com/designer/ZackFreedman/3d-model/
-Hextraction%3A%20The%20Turnstile%20Tile%20%28takes%20turns%20in%20style%29-911746
+Turnstile (Premium) https://thangs.com/designer/ZackFreedman/3d-model/Hextraction%3A%20The%20Turnstile%20Tile%20%28takes%20turns%20in%20style%29-911746
 
 Turntable https://thangs.com/designer/FyrfyX8/3d-model/Hextraction%20Turntable-915264
 
@@ -190,7 +193,7 @@ Wave https://thangs.com/designer/NoStepOnDeez/3d-model/Hextraction%20Wave%20Tile
 Wave Overdrive https://thangs.com/designer/NoStepOnDeez/3d-model/Hextraction%20Overdrive%20Wave%20Tile-1031248
 
 
-~~~On Play~~~
+# On Play
 
 Auction (Premium) https://thangs.com/designer/ZackFreedman/3d-model/Hextraction%3A%20The%20Auction%20Tile-939112
 
@@ -246,7 +249,7 @@ Tentacle https://thangs.com/designer/cswenson/3d-model/Hextraction%20Tentacle%20
 
 
 
-~~~On Destroy~~~
+# On Destroy
 
 Cartoon Bomb https://thangs.com/designer/ZackFreedman/3d-model/Hextraction%20Cartoon%20Bomb%20Tile-856458
 
@@ -254,7 +257,7 @@ Necromancer https://thangs.com/designer/3Dthee/3d-model/Hextraction%20Necromance
 
 
 
-~~~Trigger~~~
+# Trigger
 
 Airlock https://thangs.com/designer/IceChes/3d-model/Hextraction%20-%20Airlock%20Tile-903216
 
@@ -374,7 +377,7 @@ Worm Hole https://thangs.com/designer/cswenson/3d-model/Hextraction%20Worm%20Hol
 
 
 
-~~~Ongoing / Static~~~
+# Ongoing / Static
 
 Reliquary https://thangs.com/designer/Balthazar/3d-model/Hextraction%20Reliquary%20Tile-949390
 
@@ -382,7 +385,7 @@ Mutagen https://thangs.com/designer/Abalidoth/3d-model/Hextraction%20Mutagen%20T
 
 
 
-~~~Secret~~~
+# Secret
 
 Secret (Zack Pack) https://thangs.com/designer/ZackFreedman/3d-model/Hextraction%20Secret%20Tiles-856513
 
@@ -404,7 +407,7 @@ Make any Tile Secret https://www.printables.com/model/519019
 
 
 
-~~~Trap~~~
+# Trap
 
 1-Up https://thangs.com/designer/andrewtho5942/3d-model/1up%20Tile-887119
 
@@ -466,7 +469,7 @@ Zoidberg https://thangs.com/designer/ZackFreedman/3d-model/Hextraction%20Zoidber
 
 
 
-~~~Multi-Layer~~~
+# Multi-Layer
 
 Aqueduct I https://thangs.com/designer/BitTorrent/3d-model/Hextraction%20-%20Aqueduct%20I-Tile-914544
 
@@ -484,9 +487,7 @@ Multi-Bridge https://thangs.com/designer/Flabort/3d-model/Multitile%20Bridge%20V
 
 Roman Spa Elevation https://thangs.com/designer/BitTorrent/3d-model/Hextraction%20-%20Roman%20Spa%2C%20Elevation%20Tile-914553
 
-
-
-~~~Gutter Recovery~~~
+# Gutter Recovery
 
 Gutterball https://thangs.com/designer/Smoke%20and%20Lights/3d-model/Hextraction%20Gutterball%20Tile-874016
 
@@ -494,7 +495,7 @@ Respawn https://thangs.com/designer/lucas.kristandt/3d-model/Hextraction%20Respa
 
 
 
-~~~Jump~~~
+# Jump
 
 1-Up https://thangs.com/designer/andrewtho5942/3d-model/1up%20Tile-887119
 
@@ -518,7 +519,7 @@ Sportsball (Premium) https://thangs.com/designer/ZackFreedman/3d-model/The%20Spo
 
 
 
-Fall-Through Holes
+# Fall-Through Holes
 
 Balance Beam Skeleton https://thangs.com/designer/3Dthee/3d-model/Hextraction%20-%20Balance%20beam%20skeleton-873878
 
@@ -530,8 +531,7 @@ Pachinko Death https://thangs.com/designer/3Dthee/3d-model/Hextraction%20Pachink
 
 Radioactive https://thangs.com/designer/hpalinux/3d-model/Hextraction%20Tile%3A%20Radioactive-921997
 
-World’s Most Annoying Tile in the World (Premium) https://thangs.com/designer/ZackFreedman/3d-model/
-Hextraction%3A%20The%20World%27s%20Most%20Annoying%20Tile%20in%20the%20World-911748
+World’s Most Annoying Tile in the World (Premium) https://thangs.com/designer/ZackFreedman/3d-model/Hextraction%3A%20The%20World%27s%20Most%20Annoying%20Tile%20in%20the%20World-911748
 
 Sinkhole https://thangs.com/designer/Biro100/3d-model/Hextraction%20Sinkhole%20Tile%20v2-821457
 
@@ -539,7 +539,7 @@ Void https://thangs.com/designer/ZackFreedman/3d-model/Hextraction%20Void%20Tile
 
 
 
-~~~Forbidden~~~
+# Forbidden
 
 Drinxtraction (Premium) https://thangs.com/designer/ZackFreedman/3d-model/Drinxtraction%20-%20Hextraction%2C%20except%20it%27s%20a%20Drinking%20Game-863275
 
@@ -557,7 +557,7 @@ Dress and Strip https://thangs.com/designer/ransElectronics/3d-model/%5BHextract
 
 
 
-~~~Combo~~~
+# Combo
 
 Teleport https://thangs.com/designer/ZackFreedman/3d-model/Hextraction%20Teleport%20Tile-856643
 
@@ -569,7 +569,7 @@ Zipline https://thangs.com/designer/FyrfyX8/3d-model/Hextraction%3A%20Zipline-90
 
 
 
-~~~Stop / Block~~~
+# Stop / Block
 
 FU https://thangs.com/designer/janchrisklein/3d-model/Hextraction%20Fu-Tile-884717
 
@@ -577,7 +577,7 @@ Roadblock https://thangs.com/designer/jaceubs/3d-model/Hextraction%20Reroute%20T
 
 Tentacle https://thangs.com/designer/cswenson/3d-model/Hextraction%20Tentacle%20Tile-907448
 
-Novelty / Unique Aesthetics
+# Novelty / Unique Aesthetics
 
 Loop-De-Loop https://thangs.com/designer/3Dthee/3d-model/Hextraction%20Loop-de-loop%20tile-873977
 
@@ -602,11 +602,9 @@ Mr. Bones Wild Ride https://thangs.com/designer/BitTorrent/3d-model/Hextraction%
 1/3 Basic (Pack) https://thangs.com/designer/FyrfyX8/3d-model/Hextraction%201%2F3%20Basic%20tiles-905954
 Vertex-Traversing https://www.printables.com/model/483257
 
+# Zack’s Premiums https://thangs.com/designer/ZackFreedman
 
-
-~~~Zack’s Premiums~~~ https://thangs.com/designer/ZackFreedman
-
-Booster Pack 1: Hexceptions to the Rule
+## Booster Pack 1: Hexceptions to the Rule
 
 Revolver https://thangs.com/designer/ZackFreedman/3d-model/Hextraction%20Revolver%20Tile-863269
 
@@ -619,7 +617,7 @@ Shahrazad https://thangs.com/designer/ZackFreedman/3d-model/Hextraction%20Shahra
 Kill Switch https://thangs.com/designer/ZackFreedman/3d-model/Hextraction%20Kill%20Switch%20Tile-863258
 
 
-Booster Pack 2: TIme of the Hexes
+## Booster Pack 2: TIme of the Hexes
 
 Backrooms https://thangs.com/designer/ZackFreedman/3d-model/Hextraction%3A%20The%20Backrooms%20Tile-899780
 
@@ -631,7 +629,7 @@ Rewind https://thangs.com/designer/ZackFreedman/3d-model/Hextraction%3A%20The%20
 
 Subspace https://thangs.com/designer/ZackFreedman/3d-model/Hextraction%3A%20The%20Subspace%20Tile-899787
 
-Booster Pack 3: Practical F-Hex
+## Booster Pack 3: Practical F-Hex
 
 Sportsball https://thangs.com/designer/ZackFreedman/3d-model/The%20Sportsball%20Tiles%20%28imperial%20and%20metric%20sports%29-907206
 
@@ -644,7 +642,7 @@ Turnstile https://thangs.com/designer/ZackFreedman/3d-model/Hextraction%3A%20The
 World’s Most Annoying Tile in the World https://thangs.com/designer/ZackFreedman/3d-model/
 Hextraction%3A%20The%20World%27s%20Most%20Annoying%20Tile%20in%20the%20World-911748
 
-Booster Pack 4: The Hex-Tiles
+## Booster Pack 4: The Hex-Tiles
 
 U.F.T. https://thangs.com/designer/ZackFreedman/3d-model/Hextraction%3A%20The%20U.%20F.%20T.-917147
 
@@ -656,7 +654,7 @@ Quantum https://thangs.com/designer/ZackFreedman/3d-model/Hextraction%3A%20The%2
 
 Psychic https://thangs.com/designer/ZackFreedman/3d-model/Hextraction%3A%20The%20Psychic%20Tile-924633
 
-Booster Pack 5: Equivalent Hex-Change
+## Booster Pack 5: Equivalent Hex-Change
 
 Parallel Reali-Tile https://thangs.com/designer/ZackFreedman/3d-model/Hextraction%3A%20The%20Parallel%20Reali-Tile-927936
 

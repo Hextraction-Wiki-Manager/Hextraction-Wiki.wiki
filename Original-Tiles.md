@@ -14,7 +14,7 @@ Please note that a tile could be categorized in multiple ways as it may possess 
 
 ## Combo
 - [Teleport](https://github.com/Hextraction-Wiki-Manager/Hextraction-Wiki/wiki/teleport-tile)
-- [Tile Build for Two](https://github.com/Hextraction-Wiki-Manager/Hextraction-Wiki/wiki/tile-built-for-two-tile)
+- [Tile Built for Two](https://github.com/Hextraction-Wiki-Manager/Hextraction-Wiki/wiki/tile-built-for-two-tile)
 
 ## Mechanical
 - [Flip-Flop](https://github.com/Hextraction-Wiki-Manager/Hextraction-Wiki/wiki/flipflop-tile)

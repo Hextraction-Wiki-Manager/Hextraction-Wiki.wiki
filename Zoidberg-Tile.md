@@ -1,7 +1,5 @@
-Named after the alien doctor lobster from Futurama, the Zoidberg Tile acts as a random trap. It can be modified after printing to achieve different effects.
-
 # Description
-Named after the alien doctor lobster from Futurama, 
+Named after the alien doctor lobster from Futurama, the Zoidberg Tile acts as a random trap. It can be modified after printing to achieve different effects.
 
 # Rules
 **Effect Cause**: Effect Description

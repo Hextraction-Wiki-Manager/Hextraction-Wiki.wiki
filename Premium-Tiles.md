@@ -31,6 +31,6 @@
 * [The Parallel Reali-Tile](https://github.com/Hextraction-Wiki-Manager/Hextraction-Wiki/wiki/the-parallel-realitile)
 * [The Terramorphic Tile](https://github.com/Hextraction-Wiki-Manager/Hextraction-Wiki/wiki/the-terramorphic-tile)
 * [The Auction Tile](https://github.com/Hextraction-Wiki-Manager/Hextraction-Wiki/wiki/the-auction-tile)
-* [The Day Tile)(https://github.com/Hextraction-Wiki-Manager/Hextraction-Wiki/wiki/the-day-tile)
+* [The Day Tile](https://github.com/Hextraction-Wiki-Manager/Hextraction-Wiki/wiki/the-day-tile)
 * [The Night Tile](https://github.com/Hextraction-Wiki-Manager/Hextraction-Wiki/wiki/the-night-tile)
 * [Take the Tilepill](https://github.com/Hextraction-Wiki-Manager/Hextraction-Wiki/wiki/take-the-tilepill)

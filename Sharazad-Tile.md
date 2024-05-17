@@ -10,6 +10,7 @@ A tile that, when played, results in another subgame of Hextraction being played
 * Print Tile Bottom and Top
 * Print 1 Mini Star Tile
 * Print any combination of up to 6 other Mini Tiles
+* Print Rules Card
 
 # Assembly Instructions
 1. TODO

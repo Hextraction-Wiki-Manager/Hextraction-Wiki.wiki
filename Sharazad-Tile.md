@@ -3,6 +3,8 @@ A tile that, when played, results in another subgame of Hextraction being played
 
 # Rules
 **Super Duper Extra Forbidden On Play**: Set up another board and play a tile on it. For the rest of the game, players can roll and play on that board; reaching any board's end zone wins the game.
+***
+*Alternate Rules*: **Super Duper Extra Forbidden On Play**: Set up another board and play a tile on it. For the rest of the game, players can roll and play on that board. If a player would win the game and there's another active board, instead destroy the last board they used and all tiles on it. That player takes three consecutive extra turns.
 
 # Printing Instructions
 * Print Tile Bottom and Top

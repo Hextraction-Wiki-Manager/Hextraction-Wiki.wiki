@@ -10,9 +10,9 @@ If 2+ of these are off, reality tears and destroys all tiles.
 * One M3 washer
 
 # Printing Instructions
-* 1 Bottom, no supports
-* 1 Flipper, supports required
-* Rules Card
+* Print 1 Bottom, no supports
+* Print 1 Flipper, supports required
+* Print Rules Card
 
 # Assembly Instructions
 1. Insert a screw in the top of the flipper.

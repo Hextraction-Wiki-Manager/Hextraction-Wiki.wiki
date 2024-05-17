@@ -10,13 +10,13 @@ If 2+ of these are off, reality tears and destroys all tiles.
 * One M3 washer
 
 # Printing Instructions
-* Supports required
-* Print one of every file
-* Rules Card required
+* 1 Bottom, no supports
+* 1 Flipper, supports required
 
 # Assembly Instructions
-1. 1 Bottom, no supports
-2. 1 Flipper, supports required
+1. Insert a screw in the top of the flipper.
+2. Stack on screw on the bottom of the flipper.
+3. Install the flipper, keep slightly loose.
 
 # Download Link
 https://thangs.com/designer/ZackFreedman/3d-model/Hextraction%20Kill%20Switch%20Tile-863258

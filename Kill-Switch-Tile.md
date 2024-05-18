@@ -19,7 +19,9 @@ If 2+ of these are off, reality tears and destroys all tiles.
 2. Stack on screw on the bottom of the flipper.
 3. Install the flipper, keep slightly loose.
 
-# Download Link
+# Download Link (Premium)
+This a premium tile that can only be downloaded if you have an active membership to [Zack Freedman](https://thangs.com/designer/ZackFreedman). Go financially support our all mighty creator to unlock access to all premium tiles!
+
 https://thangs.com/designer/ZackFreedman/3d-model/Hextraction%20Kill%20Switch%20Tile-863258
 
 # Related

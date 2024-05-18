@@ -1,4 +1,4 @@
-# Booster Pack 1
+# Booster Pack 1: Hexceptions to the Rule
 * [Kill Switch Tile](https://github.com/Hextraction-Wiki-Manager/Hextraction-Wiki/wiki/kill-switch-tile)
 * [Shahrazad Tile](https://github.com/Hextraction-Wiki-Manager/Hextraction-Wiki/wiki/sharazad-tile)
 * [Shrink Ray Tile](https://github.com/Hextraction-Wiki-Manager/Hextraction-Wiki/wiki/shrink-ray-tile)

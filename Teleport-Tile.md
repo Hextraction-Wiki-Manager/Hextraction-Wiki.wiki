@@ -18,5 +18,8 @@ Combine the "In" and "Out" halves then place them in the pool.
 # Download Link
 https://thangs.com/designer/ZackFreedman/3d-model/Hextraction%20Teleport%20Tile-856643
 
+# Related
+* [Backrooms (Premium)](https://github.com/Hextraction-Wiki-Manager/Hextraction-Wiki/wiki/the-backrooms-tile)
+
 # Creator
 [ZackFreedman](https://thangs.com/designer/ZackFreedman)

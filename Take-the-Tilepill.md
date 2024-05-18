@@ -1,5 +1,5 @@
 # Description
-Inspired by a scene in the 1999 Action/Sci-Fi film, _The Matrix_, this tile forces another player to choose between one of two random tiles to play their next turn. Also known as the '_Red Pill, Blue Pill Tile_' and often confused with the [The Matrix Tile](https://github.com/Hextraction-Wiki-Manager/Hextraction-Wiki/wiki/The-Matrix-Tile) due to their origin.
+Inspired by a scene in the 1999 Action/Sci-Fi film, _The Matrix_, this tile forces another player to choose between one of two random tiles to play their next turn. Also known as the '_Red Pill, Blue Pill Tile_' and often confused with [The Matrix Tile](https://github.com/Hextraction-Wiki-Manager/Hextraction-Wiki/wiki/The-Matrix-Tile) due to their origin.
 
 # Rules
 **On Play**: Pick 2 different tiles from the pool. An opponent chooses one. Set it aside. They must play that tile during their next turn.

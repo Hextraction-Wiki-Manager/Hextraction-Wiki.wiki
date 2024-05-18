@@ -19,7 +19,7 @@ A mechanical left/right randomizer tile that is manually flicked once per turn b
 2. Use an [M3x8 screw](https://amzn.to/3O7JLAv) to mount a [3x7x3mm ball bearing](https://amzn.to/3BoDh96) to the base.
 3. GENTLY press the Pendulum down onto the bearing. It should swing freely at a light touch, then gradually come to rest. It might need a little [grease](https://www.amazon.com/Super-Lube-51010-Oil/dp/B000BXOGHY?linkId=af500ddd24c337c75c1ba79afba743a4&language=en_US).
 
-# Download Link
+# Download Link (Premium)
 This a premium tile that can only be downloaded if you have an active membership to [Zack Freedman](https://thangs.com/designer/ZackFreedman). Go financially support our all mighty creator to unlock access to all premium tiles!
 
 https://thangs.com/designer/ZackFreedman/3d-model/Hextraction%3A%20The%20Pendulum%20Tile-899784

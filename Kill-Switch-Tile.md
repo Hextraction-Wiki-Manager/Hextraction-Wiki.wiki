@@ -6,7 +6,7 @@ A tile with a similar mechanism to the [Flip-Flop Tile](https://github.com/Hextr
 If 2+ of these are off, reality tears and destroys all tiles.
 
 # Hardware Required
-* One M3x8 screw **OR** one M3x10 screw
+* One M3x10 screw
 * One M3 washer
 
 # Printing Instructions

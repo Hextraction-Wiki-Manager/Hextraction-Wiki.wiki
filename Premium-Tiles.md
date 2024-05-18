@@ -1,3 +1,5 @@
+Premium tiles can only be downloaded if you have an active membership to [Zack Freedman](https://thangs.com/designer/ZackFreedman). Go financially support our all mighty creator to unlock access to all premium tiles!
+
 # Booster Pack 1: Hexceptions to the Rule
 * [Kill Switch Tile](https://github.com/Hextraction-Wiki-Manager/Hextraction-Wiki/wiki/kill-switch-tile)
 * [Shahrazad Tile](https://github.com/Hextraction-Wiki-Manager/Hextraction-Wiki/wiki/sharazad-tile)

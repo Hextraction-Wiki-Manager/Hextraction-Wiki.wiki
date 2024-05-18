@@ -1,7 +1,7 @@
+# Copy this markdown for a _New Tile's Page_. Make sure to Link the _New Tile's Page_ in a sub-category [here](https://github.com/Hextraction-Wiki-Manager/Hextraction-Wiki/wiki/Tiles). This template is laid out with filler text and examples. If a section is optional, specify it in the header. Delete irrelevant headers/sections.
+
 # Description
 Put a brief tile description here.
-
-This template is laid out with filler text and examples. If a section is not relevant, remove it. If a section is optional, specify it in the header.
 
 # Rules
 **Effect Cause**: Effect Description
@@ -31,7 +31,7 @@ https://thangs.com/designer/ZackFreedman/3d-model/Hextraction%20Basic%20Tiles-85
 https://than.gs/m/856511
 
 # Related
-Make alphabetically-listed bulleted links that references another tile's page on the GitHub. These should be tiles with similar pathing or similar effects. If a referenced tile is a premium model, specify that in parentheses. Here's some examples:
+Make alphabetically-listed bulleted links that references another tile's page on the GitHub. These should be tiles with similar pathing or similar effects. If a referenced tile is a premium model, specify that in parentheses. Don't forget to link this page on the referenced page's _Related_ section! Here's some examples:
 * [Asterisk](https://github.com/Hextraction-Wiki-Manager/Hextraction-Wiki/wiki/asterisk-tile)
 * [Kill Switch (Premium)](https://github.com/Hextraction-Wiki-Manager/Hextraction-Wiki/wiki/kill-switch-tile)
 

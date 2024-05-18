@@ -17,5 +17,8 @@ A mechanical tile that alternates exiting left and right.
 # Download Link
 https://thangs.com/designer/ZackFreedman/3d-model/Hextraction%20Flip-Flop%20Tile-856502
 
+# Related
+* [Pendulum (Premium)](https://github.com/Hextraction-Wiki-Manager/Hextraction-Wiki/wiki/the-pendulum-tile)
+
 # Creator
 [ZackFreedman](https://thangs.com/designer/ZackFreedman)

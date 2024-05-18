@@ -9,7 +9,7 @@ Inspired by the green downward-flowing code in the 1999 Action/Sci-Fi film, _The
 * Recommended Colors: black base, green text
 * Rules Card required
 
-# Download Link
+# Download Link (Premium)
 This a premium tile that can only be downloaded if you have an active membership to [Zack Freedman](https://thangs.com/designer/ZackFreedman). Go financially support our all mighty creator to unlock access to all premium tiles!
 
 https://thangs.com/designer/ZackFreedman/3d-model/Hextraction%3A%20The%20Matrix%20Tile-899783

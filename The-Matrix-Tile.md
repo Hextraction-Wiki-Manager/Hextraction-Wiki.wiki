@@ -6,6 +6,7 @@ Inspired by the green downward-flowing code in the 1999 Action/Sci-Fi film, _The
 
 # Printing Instructions
 * 1-Color & 2-Color available
+* Recommended Colors: black base, green text
 
 # Download Link
 This a premium tile that can only be downloaded if you have an active membership to [Zack Freedman](https://thangs.com/designer/ZackFreedman). Go financially support our all mighty creator to unlock access to all premium tiles!

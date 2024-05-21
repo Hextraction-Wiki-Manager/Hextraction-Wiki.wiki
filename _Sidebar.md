@@ -10,4 +10,4 @@
 </details>
 
 [Template Tile page](https://github.com/Hextraction-Wiki-Manager/Hextraction-Wiki/wiki/Template-Tile-page)
-</details>
+</details> //End of Tiles

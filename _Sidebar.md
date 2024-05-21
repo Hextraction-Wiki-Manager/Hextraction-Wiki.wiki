@@ -17,5 +17,4 @@ Notice Board (Updated 5/21/2024)
 <!-- Useful quick formatting tool
 * Pasting a link over highlighted text makes hyperlinks quick
 * <details> </details> makes collapsible lists, <summary> </summary> renames them, place a <br> to separate collapse inside collapse
-
 -->

@@ -5,8 +5,7 @@
 
 ## [Tiles](https://github.com/Hextraction-Wiki-Manager/Hextraction-Wiki/wiki/Tiles)
 <details>
-<summary>Tile topics</summary>
-
+<summary>Tile topics</summary><br>
 <details>
 <summary> All Tiles Categorized</summary>
 Cat 1<br>

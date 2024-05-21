@@ -1,7 +1,7 @@
 **Wiki Navigation**
 
 # [Home](https://github.com/Hextraction-Wiki-Manager/Hextraction-Wiki/wiki)
-Notice Board (Updated 5/21/2024)
+[Notice Board](https://github.com/Hextraction-Wiki-Manager/Hextraction-Wiki/wiki/Notice-Board) (Updated 5/21/2024)
 
 ## [Tiles](https://github.com/Hextraction-Wiki-Manager/Hextraction-Wiki/wiki/Tiles)
 <details>

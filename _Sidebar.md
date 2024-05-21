@@ -12,7 +12,7 @@ Cat 1<br>
 Cat 2<br>
 </details>
 
-[Template Tile page](https://github.com/Hextraction-Wiki-Manager/Hextraction-Wiki/wiki/Template-Tile-page)<br>
+* [Template Tile page](https://github.com/Hextraction-Wiki-Manager/Hextraction-Wiki/wiki/Template-Tile-page)<br>
 
 </details>
 

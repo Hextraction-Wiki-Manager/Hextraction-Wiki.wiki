@@ -2,6 +2,8 @@
 
 # [Home](https://github.com/Hextraction-Wiki-Manager/Hextraction-Wiki/wiki)
 Notice Board
+> [!NOTE]
+> Update 5/21/2024
 Update: May 21st, 2024
 ## [Tiles](https://github.com/Hextraction-Wiki-Manager/Hextraction-Wiki/wiki/Tiles)
 <details>

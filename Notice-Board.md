@@ -13,8 +13,9 @@ Place the (## DAY) in the summary part, then the content of the update in the mi
 * This page has been created. As a sort of change log, newsletter, or notice board for big things.
 
 <!-- ///old updates should be placed inside this/// -->
+## Old updates
 <details>
-<summary>Old Updates</summary>
+<summary>Old Updates list</summary>
 
 
 <details>

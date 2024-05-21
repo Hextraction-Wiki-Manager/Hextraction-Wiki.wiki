@@ -1,7 +1,8 @@
 **Wiki Fine Navigation**
 
 # [Home](https://github.com/Hextraction-Wiki-Manager/Hextraction-Wiki/wiki)
-
+Notice Board
+Update: May 21st, 2024
 ## [Tiles](https://github.com/Hextraction-Wiki-Manager/Hextraction-Wiki/wiki/Tiles)
 <details>
 <summary>Topics</summary>

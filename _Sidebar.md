@@ -10,4 +10,10 @@
 </details>
 
 [Template Tile page](https://github.com/Hextraction-Wiki-Manager/Hextraction-Wiki/wiki/Template-Tile-page)
-</details> <!-- End of Tiles -->
+</details>
+
+<!-- Useful quick formatting tool
+* Pasting a link over highlighted text makes hyperlinks quick
+* <details> </details> makes collapsible lists, <summary> </summary> renames them
+
+-->

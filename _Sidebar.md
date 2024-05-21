@@ -5,13 +5,16 @@
 
 ## [Tiles](https://github.com/Hextraction-Wiki-Manager/Hextraction-Wiki/wiki/Tiles)
 <details>
-<summary>Topics</summary>
-<br>
+<summary>Tile topics</summary>
+
 <details>
 <summary> All Tiles Categorized</summary>
+Cat 1<br>
+Cat 2<br>
 </details>
 
-* [Template Tile page](https://github.com/Hextraction-Wiki-Manager/Hextraction-Wiki/wiki/Template-Tile-page)
+[Template Tile page](https://github.com/Hextraction-Wiki-Manager/Hextraction-Wiki/wiki/Template-Tile-page)<br>
+
 </details>
 
 <!-- Useful quick formatting tool

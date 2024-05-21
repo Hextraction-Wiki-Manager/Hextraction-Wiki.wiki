@@ -10,3 +10,5 @@ This home page will be a landing page as well as a general bulletin board for th
 
 ## [Notice board](https://github.com/Hextraction-Wiki-Manager/Hextraction-Wiki/wiki/Notice-Board)
 Last updated: `May 21, 2024`
+
+[Old notices](https://github.com/Hextraction-Wiki-Manager/Hextraction-Wiki/wiki/Notice-Board)

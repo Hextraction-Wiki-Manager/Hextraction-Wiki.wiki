@@ -10,6 +10,6 @@ This home page will be a landing page as well as a general bulletin board for th
 
 ## [Notice board](https://github.com/Hextraction-Wiki-Manager/Hextraction-Wiki/wiki/Notice-Board)
 * Latest article:
-**Getting a move on.** `May 21, 2024`
+**Getting a move on.** `21 May, 2024`
 
 [Old notices](https://github.com/Hextraction-Wiki-Manager/Hextraction-Wiki/wiki/Notice-Board)

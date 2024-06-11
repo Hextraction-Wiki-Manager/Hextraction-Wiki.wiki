@@ -1,4 +1,4 @@
-# Here's the Current _Community Tiles Catalog_ listing available fan made tiles. It's an ever-growing list and some may be missing. The plan is to add all of these to their own pages on here. https://docs.google.com/spreadsheets/d/1JfqIVOjToIS0rCQC8AIWeRLpMmSNDphn8_660eaTjaY/edit#gid=414788452
+# Here's the current [Community Tiles Catalog Spreadsheet](https://docs.google.com/spreadsheets/d/1JfqIVOjToIS0rCQC8AIWeRLpMmSNDphn8_660eaTjaY/edit#gid=414788452) listing available fan made tiles. It's an ever-growing list and some may be missing. The plan is to add all of these to their own pages on here.
 
 
 ### If you don't see a tile here, feel free to create its page by copying the [Tile Template Page](https://github.com/Hextraction-Wiki-Manager/Hextraction-Wiki/wiki/Template-Tile).
